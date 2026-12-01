@@ -1,0 +1,196 @@
+/* Palette from Numdr/ContentView.swift:
+   mainCream   Color(red: 0.98, green: 0.97, blue: 0.95) → #FAF7F2
+   darkCream   Color(red: 0.92, green: 0.90, blue: 0.85) → #EBE6D9
+   darkBeige   Color(red: 0.55, green: 0.48, blue: 0.38) → #8C7A61
+   classicBlue Color(red: 0.00, green: 0.35, blue: 0.85) → #0059D9
+   AccentColor.colorset is unset (system default); classicBlue is the app's explicit accent.
+   Text and primary buttons in the app are black / white. */
+:root {
+  color-scheme: light;
+  --bg: #FAF7F2;
+  --panel: #EBE6D9;
+  --fg: #000000;
+  --muted: #8C7A61;
+  --accent: #0059D9;
+  --line: rgba(0, 0, 0, 0.12);
+  --btn: #000000;
+  --btn-fg: #FFFFFF;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body { height: 100%; }
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--accent); }
+a:hover { opacity: 0.85; }
+
+.wrap {
+  width: 100%;
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+header.nav {
+  padding: 1.1rem 0 0;
+}
+
+header.nav .wrap {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.25rem;
+}
+
+header.nav a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 550;
+}
+
+header.nav a:hover,
+header.nav a[aria-current="page"] {
+  color: var(--fg);
+  opacity: 1;
+}
+
+.hero, .page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero {
+  justify-content: center;
+  text-align: center;
+  padding: 2rem 1.5rem 3rem;
+}
+
+.logo {
+  display: block;
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 1.15rem;
+  border-radius: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+h1.wordmark {
+  font-size: clamp(3rem, 12vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: #000;
+  margin-bottom: 2rem;
+}
+
+h1.wordmark .dot {
+  color: var(--accent);
+  margin-left: 0.02em;
+  padding-left: 0.02em;
+}
+
+a.download {
+  display: inline-block;
+  background: var(--btn);
+  color: var(--btn-fg);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.02em;
+  padding: 0.9rem 1.85rem;
+  border-radius: 999px;
+}
+
+a.download:hover { opacity: 0.88; }
+
+a.download:focus-visible,
+header.nav a:focus-visible,
+footer a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.note {
+  margin: 1.6rem auto 0;
+  max-width: 26rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.5;
+}
+
+.page {
+  padding: 1.25rem 0 3rem;
+}
+
+.page .wrap { max-width: 38rem; }
+
+.page h1 {
+  font-size: clamp(1.8rem, 5vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin: 0.4rem 0 1.5rem;
+}
+
+.page h2 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+  margin: 1.85rem 0 0.55rem;
+}
+
+.page p, .page li {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #1a1a1a;
+}
+
+.page p + p { margin-top: 0.75rem; }
+
+.page ul {
+  margin: 0.5rem 0 0 1.15rem;
+}
+
+.page li { margin: 0.25rem 0; }
+
+footer {
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+  color: var(--muted);
+  font-size: 0.8rem;
+  line-height: 1.55;
+  padding: 1.35rem 0 1.75rem;
+  text-align: center;
+}
+
+footer a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+footer a:hover { color: var(--fg); }
+
+footer .links {
+  margin: 0.2rem 0 0.55rem;
+}
+
+footer .links span {
+  margin: 0 0.4rem;
+  opacity: 0.5;
+}
+
+footer .meta { margin-top: 0.2rem; }
+
+.page h1 .dot { color: var(--accent); }

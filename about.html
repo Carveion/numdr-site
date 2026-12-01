@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Numdr.</title>
+  <meta name="description" content="What Numdr does, how it runs, and how it handles your files.">
+  <link rel="icon" href="favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+    </div>
+  </header>
+
+  <main class="page">
+    <div class="wrap">
+      <h1>About Numdr<span class="dot">.</span></h1>
+
+      <h2>What it does</h2>
+      <p>Numdr is a Mac app that adds page numbers to PDFs. You drop in a PDF or choose one, then save a new numbered copy. Numbering is drawn onto each page and never changes the original file unless you choose to replace it.</p>
+      <p>You can place numbers at the top or bottom, on the left, centre, or right, and optionally alternate sides for facing pages. Typography covers size, bold, italic, and underline, plus any font installed on your Mac. You can also use a custom text prefix in front of the page number (for example, “Appendix A - 1”). A history list keeps recently numbered files, with Reveal in Finder, and you can set a default save folder.</p>
+
+      <h2 id="how-it-runs">How it runs</h2>
+      <p>Numdr is a native SwiftUI Mac app. The current free build is a universal binary for Apple Silicon and Intel, and it requires macOS 26 or later. Page numbering runs on your Mac with PDFKit and Core Graphics; it does not need a network connection.</p>
+      <p>To install, download the DMG, open it, and run Numdr. This build is ad-hoc signed, not notarized with Apple, so macOS may block it the first time. If that happens, right-click the app and choose Open, or go to System Settings &gt; Privacy &amp; Security and click Open Anyway.</p>
+
+      <h2 id="privacy">Privacy</h2>
+      <p>Files stay on your Mac. The app has no accounts, and the source contains no analytics or tracking. History and preferences are stored locally (in User Defaults on your Mac). Outgoing network access is turned off in the Xcode project, and this free build has no licence-server or other network code. Your PDFs are not uploaded.</p>
+
+      <h2 id="source">Source and licence</h2>
+      <p>The source for this free build is public on <a href="https://github.com/Carveion/numdr-free">GitHub at Carveion/numdr-free</a>. The repository does not include a licence file, so no open-source licence should be assumed.</p>
+
+      <h2>Contact and credits</h2>
+      <p>Numdr is made by Carveion Inc. Version 1.0.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Carveion Inc.</div>
+      <div class="links">
+        <a href="about.html">About</a>
+        <span>·</span>
+        <a href="about.html#privacy">Privacy</a>
+        <span>·</span>
+        <a href="https://github.com/Carveion/numdr-free">GitHub</a>
+      </div>
+      <div>Free. No accounts. No tracking.</div>
+      <div class="meta">macOS 26+ · Version 1.0</div>
+    </div>
+  </footer>
+</body>
+</html>
