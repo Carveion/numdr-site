@@ -47,7 +47,7 @@ header.nav {
 
 header.nav .wrap {
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
   gap: 1.25rem;
 }
 
